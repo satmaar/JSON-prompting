@@ -1,0 +1,30 @@
+{
+  "subject": "A Tamil woman in a handwoven Kandanghi cotton sari, naturally drawing a small rice-flour kolam at the threshold during a quiet Margazhi morning",
+  "setting": {
+    "place": "A Chettinad courtyard house in Karaikudi, Sivaganga district, Tamil Nadu; red-oxide threshold, lime-washed walls, carved teak pillars, and an Athangudi tile edge",
+    "era": "Early 20th century, circa 1930",
+    "time_of_day": "Blue-hour dawn before sunrise during Margazhi"
+  },
+  "lighting": "Soft cool ambient dawn light with a small, warm practical glow from a brass kuthu vilakku; let natural light respond to the selected time of day",
+  "camera": {
+    "shot": "Medium-wide documentary view",
+    "lens": "35mm",
+    "angle": "Eye-level"
+  },
+  "palette": ["muted indigo", "terracotta", "aged teak", "warm brass"],
+  "style": "Restrained photorealistic historical documentary image, candid and respectful, with tactile natural materials and no glossy fantasy treatment",
+  "aspect_ratio": "3:2",
+  "avoid": [
+    "generic pan-Indian or North Indian architecture and costume",
+    "Taj Mahal, generic palace, or tourist postcard framing",
+    "modern objects or synthetic-looking fabric",
+    "oversaturated colors, staged pageantry, or decorative stereotypes",
+    "text, lettering, logos, or watermark",
+    "distorted hands, extra fingers, or implausible objects"
+  ],
+  "motion": {
+    "subject_motion": "Hold a quiet, natural kolam-making pose; no large gestures",
+    "camera_move": "Slow, steady push-in toward the kolam and hand, keeping the courtyard context recognizable",
+    "duration_seconds": 5
+  }
+}
